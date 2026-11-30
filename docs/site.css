@@ -1,0 +1,30 @@
+:root{color-scheme:dark;--page:#171a19;--line:#3b423d;--ink:#f2eee4;--muted:#c1c7bc;--accent:#d9e5ba;font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:var(--accent);text-underline-offset:.22em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.frame{width:min(100% - 48px,1120px);margin-inline:auto}
+.site-header,.site-footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.25rem;font-size:.9375rem}
+.site-header{border-bottom:1px solid var(--line)}
+.site-footer{border-top:1px solid var(--line);color:var(--muted)}
+.brand{display:inline-flex;align-items:center;gap:.65rem;color:var(--ink);text-decoration:none;font-weight:650}
+.hero{padding-block:clamp(3rem,8vw,7rem) 3rem}
+h1,h2,p{margin-block:0 1rem}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08}
+h1{font-size:clamp(3.3rem,9vw,7rem);letter-spacing:-.055em}
+h2{font-size:clamp(1.85rem,4vw,3rem);letter-spacing:-.035em}
+p,li{color:var(--muted)}
+.intro{font-size:clamp(1.12rem,2.2vw,1.4rem)}
+.download{display:inline-flex;padding:.65rem 1rem;color:var(--page);background:var(--accent);border-radius:.4rem;text-decoration:none;font-weight:700;margin-block:.55rem}
+.download:hover{background:#eef6da}
+.meta{font-size:.875rem}
+img{max-width:100%;height:auto;display:block}
+.desktop,.feature img{width:100%;height:auto;border-radius:.7rem;border:1px solid var(--line)}
+.desktop{margin-top:2rem;aspect-ratio:16/9;object-fit:cover}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:center;gap:clamp(1rem,5vw,5rem);padding-block:2rem;border-top:1px solid var(--line)}
+.install,.policy{padding-block:3rem;max-width:720px}
+.policy h1{font-size:clamp(2.75rem,7vw,5rem)}
+.policy h2{font-size:1.8rem;margin-top:2.25rem}
+.policy code{overflow-wrap:anywhere}
+li+li{margin-top:.4rem}
+@media(max-width:680px){.frame{width:calc(100% - 32px)}.feature{grid-template-columns:1fr}.feature h2{margin-bottom:.6rem}}

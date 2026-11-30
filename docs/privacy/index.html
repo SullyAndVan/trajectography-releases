@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Trajectography for macOS handles location data and optional Google Drive synchronization.">
+  <title>Privacy Policy | Trajectography</title>
+  <link rel="icon" href="../images/app-icon.png">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <header class="frame site-header">
+    <a class="brand" href="../"><img src="../images/app-icon.png" alt="" width="36" height="36"> Trajectography</a>
+  </header>
+  <main class="frame policy">
+    <h1>Privacy policy</h1>
+    <p class="meta">Effective December 1, 2026</p>
+    <p>This policy covers Trajectography for macOS and its download site. Trajectography is published by SullyAndVan.</p>
+    <h2>Location and data on your Mac</h2>
+    <p>When you start recording and grant macOS location access, the app uses your location to center maps and generate wallpapers. It stores sampled locations, saved wallpaper areas, and settings on your Mac. You can stop recording in the app or revoke access in macOS Location Services. The app can export saved areas to a JSON file where you choose to save it.</p>
+    <h2>Optional Google Drive sync</h2>
+    <p>If you connect Google Drive, Trajectography requests <code>drive.appdata</code>. It uses this permission to read and update its own files in the hidden application-data folder of your Drive. Each device’s file contains a generated device identifier and saved wallpaper areas, which can include map coordinates, zoom, and timestamps. Sync makes those areas available to your other Macs when you connect the same Google account. Raw location samples and wallpaper image files stay on your Mac.</p>
+    <p>Your browser handles Google sign-in. The app stores the Google refresh token in macOS Keychain and uses it to maintain your connection. Saved areas are transferred directly between the app and Google Drive. SullyAndVan does not receive the contents of your Drive backups. The app uses Google Drive data to provide the requested sync feature. Its use of Google user data follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <h2>Map and download services</h2>
+    <p>The app requests map tiles from OpenFreeMap and loads MapLibre from jsDelivr. Tile requests reveal the map areas being displayed to the tile provider. Those services receive ordinary network information, such as your IP address. GitHub hosts the download and currently hosts this site. The pages themselves contain no tracking scripts or sign-in forms.</p>
+    <h2>Retention and deletion</h2>
+    <p>To stop syncing on a Mac, choose <strong>Data → Disconnect Google Drive</strong>. This removes the saved refresh token from that Mac. You can also revoke the app’s access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>. To remove existing sync files, open Google Drive settings, choose <strong>Manage apps</strong>, and delete Trajectography’s hidden app data if shown. Disconnect it on your other Macs first to prevent another sync from recreating the files.</p>
+    <p>To remove local history, quit Trajectography and remove its stored files from <code>~/Library/Application Support/MapWallpaper/</code>. Any exports you made can be deleted where you saved them.</p>
+    <h2>Contact</h2>
+    <p>For questions about this policy or your data, email <a href="mailto:sullyandvan@sullyandvan.com">sullyandvan@sullyandvan.com</a>.</p>
+  </main>
+  <footer class="frame site-footer"><span>SullyAndVan</span><a href="../">Trajectography homepage</a></footer>
+</body>
+</html>
