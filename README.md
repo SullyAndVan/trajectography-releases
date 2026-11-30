@@ -35,7 +35,7 @@ When Trajectography applies a wallpaper, it saves the area that wallpaper covere
 
 **Requires macOS 14 or later.** The same disk image supports Apple silicon and Intel Macs.
 
-1. [Download Trajectography 1.7](https://github.com/SullyAndVan/trajectography-releases/releases/download/v1.7/Trajectography-1.7.dmg).
+1. [Download Trajectography 1.7.1](https://github.com/SullyAndVan/trajectography-releases/releases/download/v1.7.1/Trajectography-1.7.1.dmg).
 2. Open the disk image and drag **Trajectography** into **Applications**.
 3. Open Trajectography from **Applications**. If macOS blocks this preview because it has not been notarized, go to **System Settings → Privacy & Security → Open Anyway** after the first launch attempt. [Apple's first-launch instructions](https://support.apple.com/en-us/102445)
 4. Select **Create Trajectography** and allow location access when macOS asks. Turn on **Automatic Wallpaper** in Wallpaper Studio to have the wallpaper follow your location.
@@ -99,7 +99,7 @@ Enable **Open at Login** from the menu bar to start Trajectography when you sign
 
 Open **Data** from the app or menu bar. **Export Trajectography** saves your wallpaper areas to a JSON file. **Import Trajectography** merges areas from a backup without replacing your existing map.
 
-Google Drive sign-in for general users is pending. Local visit tracking, wallpaper generation, import, and export are available in this release.
+Choose **Data → Connect Google Drive** to open Google sign-in. Google OAuth verification is pending and Google may limit access to test accounts. Local visit tracking, wallpaper generation, import, and export are available in this release.
 
 ## Map data
 
